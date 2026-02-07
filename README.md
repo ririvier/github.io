@@ -1,2 +1,2 @@
 # github.io
-A living portfolio of projects, experiments, and continuous learning.
+Learning, building, and refining through real projects.
